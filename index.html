@@ -1,270 +1,374 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-palette="midnight">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bhavana B - Technical Apprentice | Professional Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bhavana B | DevOps and Cloud Engineer</title>
+  <meta name="description" content="Portfolio of Bhavana B, a Junior Software Engineer in Bengaluru working on Azure deployments, CI/CD automation, Jenkins pipelines and application support.">
+  <meta name="theme-color" content="#0E1220">
+  <meta property="og:title" content="Bhavana B | DevOps and Cloud Engineer">
+  <meta property="og:description" content="Azure deployments, CI/CD automation, Jenkins pipelines and application support.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23FF9F7A' stroke='%230E1220' stroke-width='4'/%3E%3Ctext x='32' y='44' font-family='Arial,sans-serif' font-size='34' font-weight='800' text-anchor='middle' fill='%230E1220'%3EB%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try {
+      var p = localStorage.getItem('palette');
+      if (['clay','ocean','forest','mono','midnight'].indexOf(p) > -1) document.documentElement.setAttribute('data-palette', p);
+    } catch (e) {}
+  </script>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <h3>BHAVANA B</h3>
+  <div class="progress" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top" aria-label="Bhavana B, back to top"><span class="logo" aria-hidden="true">B</span><span>Bhavana B</span></a>
+      <nav id="site-nav" class="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#education">Education</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="bar-actions">
+        <a class="btn small hide-sm" href="assets/Bhavana_B_Resume.pdf" download>Resume</a>
+        <button class="icon-btn menu-btn" id="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero wrap" id="top">
+      <div class="hero-copy">
+        <p class="pill"><span class="dot" aria-hidden="true"></span>Junior Software Engineer at Arthaveda.ai</p>
+        <h1>
+          <span class="l1">Hi, I'm Bhavana.</span>
+          <span class="l2">I <em>deploy</em>, <em>monitor</em> and <em>automate</em> <span class="hl">cloud applications.</span></span>
+        </h1>
+        <p class="lead">I have 1+ year of experience in cloud deployment, DevOps and application support, working with Azure services, CI/CD automation, troubleshooting and resource monitoring.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View my work <span aria-hidden="true">&rarr;</span></a>
+          <a class="btn" href="#contact">Get in touch</a>
+        </div>
+        <ul class="meta-pills">
+          <li>Bengaluru, India</li>
+          <li>Azure</li>
+          <li>CI/CD</li>
+          <li>Linux</li>
+        </ul>
+      </div>
+
+      <div class="photo-wrap">
+        <figure class="photo">
+          <img src="assets/photo.jpg" width="880" height="1100" alt="Portrait of Bhavana B" fetchpriority="high">
+        </figure>
+
+        <div class="badge" aria-hidden="true">
+          <svg viewBox="0 0 120 120">
+            <defs><path id="circ" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+            <circle cx="60" cy="60" r="58" class="badge-bg"/>
+            <text class="badge-text"><textPath href="#circ" startOffset="0" textLength="270" lengthAdjust="spacing">DEVOPS • CLOUD • AZURE • CI/CD • </textPath></text>
+            <text x="60" y="71" text-anchor="middle" class="badge-b">B</text>
+          </svg>
+        </div>
+
+        <span class="sticker s1" title="Microsoft Azure"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/azure/azure-original.svg" alt="Microsoft Azure" width="32" height="32" loading="lazy"></span>
+        <span class="sticker s2" title="Amazon Web Services"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="Amazon Web Services" width="36" height="36" loading="lazy"></span>
+        <span class="sticker s3" title="Jenkins"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/jenkins/jenkins-original.svg" alt="Jenkins" width="32" height="32" loading="lazy"></span>
+        <span class="sticker s4" title="Docker"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/docker/docker-original.svg" alt="Docker" width="32" height="32" loading="lazy"></span>
+      </div>
+    </section>
+
+    <!-- TEXT BAND -->
+    <div class="band" aria-hidden="true">
+      <div class="band-track">
+        <span>DevOps</span><i></i><span>Cloud engineering</span><i></i><span>CI/CD automation</span><i></i><span>Azure</span><i></i><span>AWS</span><i></i><span>Jenkins</span><i></i><span>Docker</span><i></i><span>Linux</span><i></i>
+        <span>DevOps</span><i></i><span>Cloud engineering</span><i></i><span>CI/CD automation</span><i></i><span>Azure</span><i></i><span>AWS</span><i></i><span>Jenkins</span><i></i><span>Docker</span><i></i><span>Linux</span><i></i>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="section wrap" id="about">
+      <div class="section-head reveal">
+        <p class="label">01 / About me</p>
+        <h2>From build to deployment to day-to-day support, <em>I keep applications running.</em></h2>
+      </div>
+
+      <div class="stats card reveal">
+        <div class="stat"><span class="num" data-count="1" data-suffix="+">1+</span><span class="cap">Year in DevOps and cloud</span></div>
+        <div class="stat"><span class="num" data-count="7">7</span><span class="cap">Azure services used</span></div>
+        <div class="stat"><span class="num" data-count="2">2</span><span class="cap">Cloud platforms, Azure and AWS</span></div>
+        <div class="stat"><span class="num" data-count="7.92" data-decimals="2">7.92</span><span class="cap">CGPA, B.E. 2024</span></div>
+      </div>
+
+      <div class="about-grid">
+        <div class="prose reveal">
+          <p>At Arthaveda.ai I deploy and maintain web, containerized and serverless applications on Azure. When something breaks, I work through logs, configuration checks and runtime behaviour to find the cause.</p>
+          <p>Before that I spent a year as a DevOps apprentice at Dell Technologies on a 5G-RAN project, supporting Jenkins pipelines, resolving build and deployment issues with the development teams, and automating release work across GitHub repositories.</p>
+        </div>
+        <ol class="do-list reveal">
+          <li><span class="idx">01</span><div><h3>Deploy</h3><p>Web, containerized and serverless applications on Azure App Service, Static Web Apps, Container Apps and Function Apps.</p></div><span class="arr" aria-hidden="true">&nearr;</span></li>
+          <li><span class="idx">02</span><div><h3>Automate</h3><p>CI/CD pipeline code, Jenkins workflows and release tasks across GitHub repositories.</p></div><span class="arr" aria-hidden="true">&nearr;</span></li>
+          <li><span class="idx">03</span><div><h3>Monitor</h3><p>CPU and memory utilization, to identify resource bottlenecks and support availability.</p></div><span class="arr" aria-hidden="true">&nearr;</span></li>
+          <li><span class="idx">04</span><div><h3>Troubleshoot</h3><p>Deployment and product issues, using log analysis, configuration checks and runtime investigation.</p></div><span class="arr" aria-hidden="true">&nearr;</span></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section class="section wrap" id="experience">
+      <div class="section-head reveal">
+        <p class="label">02 / Experience</p>
+        <h2>Two roles, one thread: <em>dependable releases and deployments.</em></h2>
+      </div>
+      <ol class="timeline">
+        <li class="job reveal">
+          <span class="node current" aria-hidden="true"></span>
+          <div class="job-card card">
+            <div class="job-top">
+              <div>
+                <h3>Junior Software Engineer</h3>
+                <p class="org">Arthaveda.ai</p>
+              </div>
+              <div class="job-side">
+                <span class="status running"><span class="dot" aria-hidden="true"></span>Current</span>
+                <span class="dates">July 2026 to Present</span>
+              </div>
             </div>
-            <ul class="nav-menu">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
+            <ul class="ticks">
+              <li>Deployed and maintained web, containerized and serverless applications on Azure App Service, Static Web Apps, Container Apps and Function Apps, ensuring continuous availability.</li>
+              <li>Integrated applications with Azure Database for PostgreSQL, Azure Storage and Key Vault to manage data, file storage and secrets securely.</li>
+              <li>Troubleshot deployment issues using log analysis and configuration checks; monitored CPU and memory utilization to identify resource bottlenecks.</li>
+              <li>Developed CI/CD pipeline code and deployment scripts to automate builds, application configuration and releases.</li>
             </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
+          </div>
+        </li>
+        <li class="job reveal">
+          <span class="node" aria-hidden="true"></span>
+          <div class="job-card card">
+            <div class="job-top">
+              <div>
+                <h3>Technical Apprentice, DevOps</h3>
+                <p class="org">Dell Technologies | 5G-RAN</p>
+              </div>
+              <div class="job-side">
+                <span class="status done"><span class="dot" aria-hidden="true"></span>Completed</span>
+                <span class="dates">July 2025 to July 2026</span>
+              </div>
             </div>
-        </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>BHAVANA B</h1>
-            <h2>Technical Apprentice | Dell Technologies</h2>
-            <p>Passionate IT professional with 1 year of experience in technical operations and DevOps practices. Currently learning and contributing to enterprise-level projects at Dell Technologies. Eager to grow my skills in automation, cloud technologies, and software development.</p>
-            <div class="hero-buttons">
-                <a href="#contact" class="btn btn-primary">Get In Touch</a>
-                <a href="#experience" class="btn btn-secondary">View Experience</a>
-                <a href="./images/Bhavana_CV.pdf" download="Bhavana_B_Resume.pdf" class="btn btn-outline">Download Resume</a>
-            </div>
-            <div class="social-links">
-                <a href="https://www.linkedin.com/in/bhavana-basavanna-b16185271" target="_blank" class="social-link">
-                    <i class="fab fa-linkedin"></i> LinkedIn
-                </a>
-                <a href="https://github.com/bhavana" target="_blank" class="social-link">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-            </div>
-        </div>
-            </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2><i class="fas fa-user"></i> About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>Hello! I'm Bhavana B, a passionate Technical Apprentice at Dell Technologies. I'm excited to start my journey in the IT industry and eager to learn new technologies and contribute to meaningful projects.</p>
-                    <p>I enjoy working with automation tools, learning about cloud technologies, and exploring how software development and operations work together. I'm a quick learner and always ready to take on new challenges.</p>
-                </div>
-                <div class="about-image">
-                    <div class="profile-image">
-                        <img src="images/my_profile.jpg" alt="Bhavana B - Technical Apprentice">
-                    </div>
-                    <div class="tech-stack">
-                        <i class="fab fa-jenkins"></i>
-                        <i class="fab fa-docker"></i>
-                        <i class="fab fa-python"></i>
-                        <i class="fab fa-linux"></i>
-                        <i class="fab fa-git-alt"></i>
-                    </div>
-                </div>
-            </div>
-        </div>
+            <ul class="ticks">
+              <li>Supported Jenkins CI/CD workflows for a 5G-RAN project by monitoring pipeline runs, analyzing console logs and resolving build and deployment issues with development teams.</li>
+              <li>Automated release branch creation and pull request generation across multiple GitHub repositories, reducing repetitive manual work.</li>
+              <li>Automated branch protection validation and repository configuration during release cycles, improving release consistency.</li>
+              <li>Resolved support tickets, completed Agile user stories and validated deployments.</li>
+            </ul>
+          </div>
+        </li>
+      </ol>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2><i class="fas fa-tools"></i> Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <h3><i class="fas fa-laptop-code"></i> Technical Skills</h3>
-                    <ul>
-                        <li>Basic Python Programming</li>
-                        <li>Linux Fundamentals</li>
-                        <li>Git Version Control</li>
-                        <li>Web Basics (HTML, CSS)</li>
-                        <li>SQL Database Basics</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-cloud"></i> Learning Technologies</h3>
-                    <ul>
-                        <li>Cloud Computing (AWS Basics)</li>
-                        <li>DevOps Concepts</li>
-                        <li>Container Technologies (Docker)</li>
-                        <li>Automation Tools</li>
-                        <li>CI/CD Pipelines</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-heart"></i> Soft Skills</h3>
-                    <ul>
-                        <li>Quick Learner</li>
-                        <li>Problem Solving</li>
-                        <li>Team Collaboration</li>
-                        <li>Communication</li>
-                        <li>Time Management</li>
-                    </ul>
-                </div>
-                <div class="skill-category">
-                    <h3><i class="fas fa-book"></i> Tools & Platforms</h3>
-                    <ul>
-                        <li>GitHub</li>
-                        <li>VS Code</li>
-                        <li>Command Line</li>
-                        <li>Jira (Basic)</li>
-                        <li>Microsoft Office</li>
-                    </ul>
-                </div>
-            </div>
+    <!-- PROJECTS -->
+    <section class="section wrap" id="projects">
+      <div class="section-head reveal">
+        <p class="label">03 / Projects</p>
+        <h2>Hosting, wiring and <em>verifying applications.</em></h2>
+      </div>
+
+      <article class="project p1 reveal">
+        <div class="project-text">
+          <p class="project-meta">Professional project · July 2026</p>
+          <h3>Multi-Application Deployment on Microsoft Azure</h3>
+          <ul class="ticks">
+            <li>Hosted application backends and frontends on Azure App Service, Container Apps and Static Web Apps, and supported serverless components using Azure Function Apps.</li>
+            <li>Integrated PostgreSQL, Azure Storage and Key Vault; configured deployments and validated applications after releases.</li>
+          </ul>
+          <ul class="tags" aria-label="Technologies">
+            <li>Azure App Service</li><li>Container Apps</li><li>Static Web Apps</li><li>Function Apps</li><li>PostgreSQL</li><li>Key Vault</li>
+          </ul>
         </div>
+        <figure class="project-visual">
+          <svg viewBox="0 0 600 290" role="img" aria-labelledby="arch-title arch-desc" id="arch">
+            <title id="arch-title">Azure services used in the project</title>
+            <desc id="arch-desc">Static Web Apps host the frontend. App Service, Container Apps and Function Apps provide compute. Azure Database for PostgreSQL, Azure Storage and Key Vault provide data and secrets.</desc>
+            <text class="cap" x="10" y="20">FRONTEND</text>
+            <text class="cap" x="205" y="20">COMPUTE</text>
+            <text class="cap" x="425" y="20">DATA AND SECRETS</text>
+
+            <line class="track" x1="140" y1="150" x2="437" y2="150"/>
+
+            <rect class="node-r" x="10" y="124" width="130" height="52" rx="10"/>
+            <text class="lbl" x="75" y="146" text-anchor="middle">Static</text>
+            <text class="lbl" x="75" y="163" text-anchor="middle">Web Apps</text>
+
+            <rect class="group" x="205" y="30" width="165" height="240" rx="14"/>
+            <g class="n"><rect class="node-r" x="217" y="45" width="141" height="50" rx="10"/><text class="lbl" x="287" y="75" text-anchor="middle">App Service</text></g>
+            <g class="n"><rect class="node-r" x="217" y="125" width="141" height="50" rx="10"/><text class="lbl" x="287" y="155" text-anchor="middle">Container Apps</text></g>
+            <g class="n"><rect class="node-r" x="217" y="205" width="141" height="50" rx="10"/><text class="lbl" x="287" y="235" text-anchor="middle">Function Apps</text></g>
+
+            <rect class="group" x="425" y="30" width="165" height="240" rx="14"/>
+            <g class="n"><rect class="node-r" x="437" y="45" width="141" height="50" rx="10"/><text class="lbl" x="507" y="66" text-anchor="middle">Azure Database</text><text class="lbl" x="507" y="83" text-anchor="middle">for PostgreSQL</text></g>
+            <g class="n"><rect class="node-r" x="437" y="125" width="141" height="50" rx="10"/><text class="lbl" x="507" y="155" text-anchor="middle">Azure Storage</text></g>
+            <g class="n"><rect class="node-r" x="437" y="205" width="141" height="50" rx="10"/><text class="lbl" x="507" y="235" text-anchor="middle">Key Vault</text></g>
+
+            <g class="packets" aria-hidden="true">
+              <circle r="5" class="packet"><animateMotion dur="2.8s" begin="0s" repeatCount="indefinite" path="M140 150 H437"/></circle>
+              <circle r="5" class="packet"><animateMotion dur="2.8s" begin="-0.93s" repeatCount="indefinite" path="M140 150 H437"/></circle>
+              <circle r="5" class="packet"><animateMotion dur="2.8s" begin="-1.86s" repeatCount="indefinite" path="M140 150 H437"/></circle>
+            </g>
+          </svg>
+          <figcaption>Services involved, grouped by role. Moving dots are illustrative.</figcaption>
+        </figure>
+      </article>
+
+      <article class="project p2 reverse reveal">
+        <div class="project-text">
+          <p class="project-meta">Python, Linux, Jenkins, Git, GitHub · April 2026</p>
+          <h3>System Health Monitor</h3>
+          <ul class="ticks">
+            <li>Developed a Python script that collects and displays CPU, memory and disk usage, hostname, operating system, and current date and time.</li>
+            <li>Automated script execution through a Jenkins Pipeline to collect system health data during pipeline runs.</li>
+          </ul>
+          <ul class="tags" aria-label="Technologies">
+            <li>Python</li><li>Linux</li><li>Jenkins</li><li>Git</li><li>GitHub</li>
+          </ul>
+        </div>
+        <figure class="project-visual">
+          <div class="widget" aria-label="Illustrative system health display">
+            <div class="widget-top"><span>system-health</span><span class="tag-illus">Illustrative values</span></div>
+            <div class="gauges">
+              <div class="gauge" data-key="cpu">
+                <svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bg" cx="40" cy="40" r="34"/><circle class="fg" cx="40" cy="40" r="34" pathLength="100" stroke-dasharray="100" stroke-dashoffset="62"/></svg>
+                <span class="val">38%</span><span class="nm">CPU</span>
+              </div>
+              <div class="gauge" data-key="mem">
+                <svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bg" cx="40" cy="40" r="34"/><circle class="fg" cx="40" cy="40" r="34" pathLength="100" stroke-dasharray="100" stroke-dashoffset="46"/></svg>
+                <span class="val">54%</span><span class="nm">Memory</span>
+              </div>
+              <div class="gauge" data-key="disk">
+                <svg viewBox="0 0 80 80" aria-hidden="true"><circle class="bg" cx="40" cy="40" r="34"/><circle class="fg" cx="40" cy="40" r="34" pathLength="100" stroke-dasharray="100" stroke-dashoffset="71"/></svg>
+                <span class="val">29%</span><span class="nm">Disk</span>
+              </div>
+            </div>
+            <dl class="kv">
+              <div><dt>Hostname</dt><dd>example-host</dd></div>
+              <div><dt>Operating system</dt><dd>Linux</dd></div>
+              <div><dt>Date and time</dt><dd id="clock">--</dd></div>
+            </dl>
+          </div>
+          <figcaption>The script reports these fields; the values here are for illustration only.</figcaption>
+        </figure>
+      </article>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="experience">
-        <div class="container">
-            <h2><i class="fas fa-briefcase"></i> Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-content">
-                        <h3>Technical Apprentice</h3>
-                        <h4>Dell Technologies</h4>
-                        <span class="date">2025 - Present</span>
-                        <ul>
-                            <li>Learning and contributing to enterprise-level IT projects</li>
-                            <li>Gaining hands-on experience with DevOps tools and practices</li>
-                            <li>Working with Jenkins pipelines and Groovy scripting for CI/CD automation</li>
-                            <li>Learning container technologies (Docker, Podman) and build optimization</li>
-                            <li>Assisting in test automation using Robot Framework and Python scripting</li>
-                            <li>Developing skills in Linux system administration and shell scripting</li>
-                            <li>Collaborating with senior team members on technical solutions and process improvements</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <!-- SKILLS / PIPELINE -->
+    <section class="section wrap" id="skills">
+      <div class="section-head reveal">
+        <p class="label">04 / Skills</p>
+        <h2>My toolchain, <em>stage by stage.</em></h2>
+      </div>
+
+      <ol class="pipeline card reveal" aria-label="Delivery pipeline stages and the tools used in each">
+        <li class="pstage"><span class="pnode">1</span><h3>Source</h3><p>Git, GitHub</p></li>
+        <li class="pstage"><span class="pnode">2</span><h3>Build</h3><p>Jenkins, Groovy, CI/CD Pipelines</p></li>
+        <li class="pstage"><span class="pnode">3</span><h3>Package</h3><p>Docker, Podman, Buildah, JFrog Artifactory</p></li>
+        <li class="pstage"><span class="pnode">4</span><h3>Deploy</h3><p>Azure App Service, Container Apps, Static Web Apps, Function Apps, AWS EC2</p></li>
+        <li class="pstage"><span class="pnode">5</span><h3>Monitor</h3><p>CPU and memory monitoring, CloudWatch, log analysis</p></li>
+      </ol>
+
+      <dl class="skill-rows reveal">
+        <div><dt>DevOps and CI/CD</dt><dd><ul class="chips"><li>Jenkins</li><li>Git</li><li>GitHub</li><li>CI/CD Pipelines</li><li>JFrog Artifactory</li></ul></dd></div>
+        <div><dt>Containerization</dt><dd><ul class="chips"><li>Docker</li><li>Podman</li><li>Buildah</li></ul></dd></div>
+        <div><dt>Microsoft Azure</dt><dd><ul class="chips"><li>App Service</li><li>Static Web Apps</li><li>Container Apps</li><li>Function Apps</li><li>Azure Database for PostgreSQL</li><li>Key Vault</li><li>Azure Storage</li></ul></dd></div>
+        <div><dt>Amazon Web Services</dt><dd><ul class="chips"><li>EC2</li><li>IAM</li><li>VPC</li><li>S3</li><li>CloudWatch</li><li>Public and private subnets</li><li>Route tables</li><li>Internet Gateway</li><li>NAT Gateway</li><li>Security Groups</li><li>SSH</li></ul></dd></div>
+        <div><dt>Programming and scripting</dt><dd><ul class="chips"><li>Python</li><li>SQL</li><li>Groovy</li><li>Shell Scripting</li></ul></dd></div>
+        <div><dt>Operating systems</dt><dd><ul class="chips"><li>Linux: RHEL</li><li>Amazon Linux</li><li>Ubuntu</li></ul></dd></div>
+      </dl>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2><i class="fas fa-project-diagram"></i> Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-globe"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>Personal Portfolio Website</h3>
-                        <p>Created my first professional portfolio website using HTML, CSS, and JavaScript to showcase my skills and projects.</p>
-                        <div class="project-tech">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JavaScript</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-terminal"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>Basic Python Scripts</h3>
-                        <p>Developed simple Python scripts for file management, data processing, and basic automation tasks.</p>
-                        <div class="project-tech">
-                            <span>Python</span>
-                            <span>File I/O</span>
-                            <span>Automation</span>
-                        </div>
-                    </div>
-                </div>
-                <div class="project-card">
-                    <div class="project-image">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <div class="project-content">
-                        <h3>Git Learning Projects</h3>
-                        <p>Practiced version control by creating and managing multiple small projects, learning branching and collaboration.</p>
-                        <div class="project-tech">
-                            <span>Git</span>
-                            <span>GitHub</span>
-                            <span>Version Control</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- EDUCATION -->
+    <section class="section wrap" id="education">
+      <div class="section-head reveal">
+        <p class="label">05 / Education</p>
+        <h2>The foundation <em>behind the work.</em></h2>
+      </div>
+      <div class="edu-grid">
+        <ol class="edu-list reveal">
+          <li class="card">
+            <div><h3>B.E. in Information Science and Engineering</h3><p>Vidya Vikas Institute of Engineering &amp; Technology, Mysore</p></div>
+            <div class="edu-side"><span>2020 to 2024</span><strong>CGPA 7.92/10</strong></div>
+          </li>
+          <li class="card">
+            <div><h3>PUC (PCMB)</h3><p>JSS Girls PU College</p></div>
+            <div class="edu-side"><span>2018 to 2020</span><strong>81%</strong></div>
+          </li>
+          <li class="card">
+            <div><h3>SSLC</h3><p>JSS Mahavidya Peeta</p></div>
+            <div class="edu-side"><span>2017 to 2018</span><strong>78%</strong></div>
+          </li>
+        </ol>
+        <div class="edu-aside reveal">
+          <h3>Certifications</h3>
+          <ul class="certs">
+            <li class="card"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="m8.5 14 -1.5 7 5-3 5 3-1.5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>AWS Cloud Fundamentals</li>
+            <li class="card"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="9" r="6" fill="none" stroke="currentColor" stroke-width="2"/><path d="m8.5 14 -1.5 7 5-3 5 3-1.5-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg>DevOps Certification (Udemy)</li>
+          </ul>
+          <h3>Relevant coursework</h3>
+          <ul class="chips">
+            <li>Database Management Systems (DBMS/RDBMS)</li>
+            <li>Object-Oriented Programming (OOP)</li>
+            <li>Problem Solving</li>
+            <li>Logical Programming</li>
+          </ul>
         </div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2><i class="fas fa-envelope"></i> Contact</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>Let's Connect!</h3>
-                    <p>I'm excited to connect with professionals and learn from their experiences. Feel free to reach out for opportunities or just to say hello!</p>
-                    <div class="contact-links">
-                        <a href="mailto:bbhavana381@gmail.com" class="contact-link">
-                            <i class="fas fa-envelope"></i>
-                            <span>bbhavana381@gmail.com</span>
-                        </a>
-                        <a href="tel:+919876543210" class="contact-link">
-                            <i class="fas fa-phone"></i>
-                            <span>+91 98765 43210</span>
-                        </a>
-                        <a href="https://www.linkedin.com/in/bhavana-basavanna-b16185271" target="_blank" class="contact-link">
-                            <i class="fab fa-linkedin"></i>
-                            <span>LinkedIn Profile</span>
-                        </a>
-                        <a href="https://github.com/bhavana" target="_blank" class="contact-link">
-                            <i class="fab fa-github"></i>
-                            <span>GitHub</span>
-                        </a>
-                    </div>
-                </div>
-                <div class="contact-form">
-                    <form>
-                        <div class="form-group">
-                            <input type="text" placeholder="Your Name" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="email" placeholder="Your Email" required>
-                        </div>
-                        <div class="form-group">
-                            <input type="text" placeholder="Subject" required>
-                        </div>
-                        <div class="form-group">
-                            <textarea placeholder="Your Message" rows="5" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
-                </div>
-            </div>
+    <!-- CONTACT -->
+    <section class="section wrap contact" id="contact">
+      <div class="contact-card reveal">
+        <p class="label">06 / Contact</p>
+        <h2>Let's talk about <em>DevOps and cloud engineering.</em></h2>
+        <p class="lead">Email is the quickest way to reach me. My resume is available as a PDF.</p>
+        <div class="cta">
+          <a class="btn primary" href="mailto:bbhavana381@gmail.com">Email me <span aria-hidden="true">&rarr;</span></a>
+          <button class="btn" id="copy-email" type="button" data-email="bbhavana381@gmail.com">Copy email address</button>
+          <a class="btn" href="https://www.linkedin.com/in/bhavana-basavanna-b16185271/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <!-- GitHub: add your profile link here, for example https://github.com/your-username -->
+          <a class="btn" href="assets/Bhavana_B_Resume.pdf" download>Download resume</a>
         </div>
+        <p class="email-line">bbhavana381@gmail.com</p>
+      </div>
     </section>
+  </main>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Bhavana B. All rights reserved.</p>
-            <div class="footer-social">
-                <a href="https://www.linkedin.com/in/bhavana-basavanna-b16185271" target="_blank">
-                    <i class="fab fa-linkedin"></i>
-                </a>
-                <a href="https://github.com/bhavana" target="_blank">
-                    <i class="fab fa-github"></i>
-                </a>
-            </div>
-        </div>
-    </footer>
+  <!-- Palette picker -->
+  <div class="dock" role="group" aria-label="Colour palette">
+    <span class="dock-label">Palette</span>
+    <button type="button" class="sw" data-palette="clay" aria-label="Cream and terracotta" aria-pressed="false" title="Cream and terracotta"></button>
+    <button type="button" class="sw" data-palette="ocean" aria-label="Sky and cobalt" aria-pressed="false" title="Sky and cobalt"></button>
+    <button type="button" class="sw" data-palette="forest" aria-label="Forest and gold" aria-pressed="false" title="Forest and gold"></button>
+    <button type="button" class="sw" data-palette="mono" aria-label="Paper and orange" aria-pressed="false" title="Paper and orange"></button>
+    <button type="button" class="sw" data-palette="midnight" aria-label="Midnight and peach" aria-pressed="true" title="Midnight and peach"></button>
+  </div>
 
-    <script src="script.js"></script>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <p>© 2026 Bhavana B · Bengaluru, India</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
 </body>
 </html>
